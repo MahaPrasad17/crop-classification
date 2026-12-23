@@ -1,0 +1,36 @@
+                     precision    recall  f1-score   support
+
+             Cherry      0.667     0.800     0.727         5
+       Coffee-plant      0.667     0.500     0.571         4
+           Cucumber      0.800     1.000     0.889         4
+   Fox_nut(Makhana)      0.750     1.000     0.857         3
+              Lemon      0.800     1.000     0.889         4
+         Olive-tree      1.000     0.750     0.857         4
+Pearl_millet(bajra)      1.000     1.000     1.000         6
+      Tobacco-plant      0.667     0.800     0.727         5
+             almond      1.000     1.000     1.000         3
+             banana      1.000     0.600     0.750         5
+           cardamom      1.000     1.000     1.000         3
+             chilli      0.750     1.000     0.857         3
+              clove      0.667     1.000     0.800         4
+            coconut      1.000     1.000     1.000         3
+             cotton      1.000     0.800     0.889         5
+               gram      1.000     0.750     0.857         4
+              jowar      1.000     1.000     1.000         4
+               jute      1.000     0.667     0.800         3
+              maize      1.000     0.750     0.857         4
+        mustard-oil      1.000     1.000     1.000         4
+             papaya      0.750     1.000     0.857         3
+          pineapple      1.000     0.750     0.857         4
+               rice      1.000     1.000     1.000         5
+           soyabean      0.800     1.000     0.889         4
+          sugarcane      1.000     0.750     0.857         4
+          sunflower      1.000     1.000     1.000         4
+                tea      0.750     1.000     0.857         3
+             tomato      1.000     1.000     1.000         4
+vigna-radiati(Mung)      1.000     0.750     0.857         4
+              wheat      1.000     1.000     1.000         4
+
+           accuracy                          0.882       119
+          macro avg      0.902     0.889     0.883       119
+       weighted avg      0.904     0.882     0.881       119

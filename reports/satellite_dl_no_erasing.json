@@ -1,0 +1,39 @@
+{
+  "accuracy": 0.98,
+  "macro_f1": 0.9798106906777388,
+  "n_test": 5400,
+  "model": "resnet18",
+  "history": [
+    {
+      "loss": 0.6318096208760119,
+      "val_accuracy": 0.8922222222222222
+    },
+    {
+      "loss": 0.4768375869341723,
+      "val_accuracy": 0.9585185185185185
+    },
+    {
+      "loss": 0.40062768440546953,
+      "val_accuracy": 0.975925925925926
+    },
+    {
+      "loss": 0.343400893248911,
+      "val_accuracy": 0.9825925925925926
+    }
+  ],
+  "occluded_25pct": {
+    "accuracy": 0.3553703703703704,
+    "macro_f1": 0.34418105711074126
+  },
+  "review": {
+    "threshold": 0.7360244989395142,
+    "temperature": 0.65,
+    "auto_accepted_share": 0.9868518518518519,
+    "auto_accepted_accuracy": 0.985175455057234
+  },
+  "seconds": 870,
+  "cultivated_vs_not": {
+    "accuracy": 0.9914814814814815,
+    "macro_f1": 0.9871465189213177
+  }
+}
